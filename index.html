@@ -1,4 +1,4 @@
-  
+   
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,7 +40,7 @@
       "addressRegion": "Telangana",
       "addressCountry": "IN"
     },
-    "telephone": ["+91 90008 65070", "+91 94914 91719"],
+    "telephone": ["+91 90008 65070", "+91 90591 20100"],
     "url": "https://gopichand1998-cse.github.io/avsconventionhall/",
     "sameAs": ["https://www.instagram.com/avs_convention_ac_hall/"]
   }
@@ -335,8 +335,11 @@
       align-items: center;
       color: white;
       background:
-        linear-gradient(90deg, rgba(34,10,15,0.88), rgba(34,10,15,0.36)),
-        url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;
+        radial-gradient(ellipse at 78% 28%, rgba(212,165,76,.25), transparent 34%),
+        linear-gradient(115deg, rgba(34,10,15,.97), rgba(82,22,32,.90)),
+        repeating-linear-gradient(45deg, rgba(255,220,150,.045) 0 2px, transparent 2px 12px);
+      position: relative;
+      overflow: hidden;
     }
 
     .hero-content {
@@ -567,8 +570,9 @@
       text-align: center;
       color: white;
       background:
-        linear-gradient(rgba(61,16,24,0.88), rgba(61,16,24,0.88)),
-        url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1800&q=80') center/cover;
+        radial-gradient(circle at 15% 20%, rgba(232,210,165,.20), transparent 28%),
+        radial-gradient(circle at 85% 80%, rgba(196,154,80,.18), transparent 30%),
+        linear-gradient(120deg, #3d1018, #641b25 58%, #4b1720);
     }
 
     .booking-banner h2 {
@@ -996,6 +1000,69 @@
       .map-embed iframe { height: 250px; }
     }
 
+
+    /* HINDU FESTIVE VISUAL IDENTITY */
+    .hero::after {
+      content: "ॐ";
+      position: absolute;
+      right: clamp(20px, 8vw, 130px);
+      top: 50%;
+      transform: translateY(-50%);
+      color: rgba(232,210,165,.12);
+      font-family: serif;
+      font-size: clamp(180px, 30vw, 390px);
+      line-height: 1;
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-tag { border-color: rgba(232,210,165,.8); background: rgba(61,16,24,.28); }
+    .hero h1 { text-shadow: 0 4px 22px rgba(0,0,0,.28); }
+    .section-heading h2::after {
+      content: "✦  ॐ  ✦";
+      display: block;
+      margin-top: 10px;
+      color: var(--gold);
+      font-family: serif;
+      font-size: 17px;
+      letter-spacing: 5px;
+    }
+    .events-section {
+      background:
+        radial-gradient(circle at 8% 10%, rgba(196,154,80,.12), transparent 22%),
+        radial-gradient(circle at 92% 90%, rgba(100,27,37,.07), transparent 25%),
+        #fbf5e9;
+    }
+    .event-category { margin: 36px 0 16px; }
+    .event-category h3 {
+      display: flex; align-items: center; gap: 12px;
+      color: var(--maroon); font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(23px, 3vw, 30px); border-bottom: 1px solid #dfc99f;
+      padding-bottom: 10px;
+    }
+    .event-category h3::before { content: "✥"; color: var(--gold); font-size: 20px; }
+    .event-category p { color: var(--muted); font-size: 13px; margin: 8px 0 16px; }
+    .event-card { border: 1px solid #eadcc4; }
+    .event-card h3 { min-height: 66px; }
+    .event-symbol {
+      height: 150px; display: grid; place-items: center;
+      color: #f7e8c6; font-size: 58px;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(255,220,150,.2), transparent 42%),
+        linear-gradient(135deg, #511722, #8b3c36 55%, #c49a50);
+    }
+    .event-card img { display: none; }
+    .event-card.has-poster img { display: block; }
+    .event-card.has-poster .event-symbol { display: none; }
+    .poster-note {
+      margin: 20px auto 0; max-width: 760px; text-align: center;
+      color: #6e5b4d; font-size: 12px;
+    }
+    @media (max-width: 760px) {
+      .hero::after { right: -18px; top: 65%; font-size: 180px; }
+      .event-category { margin-top: 28px; }
+      .event-symbol { height: 125px; }
+    }
+
   </style>
 </head>
 
@@ -1040,12 +1107,12 @@
     <div class="ticker-track">
       <span data-i18n="tickerTitle">📞 CALL FOR BOOKINGS:</span>
       <a href="tel:+919000865070">Naveen Kumar: +91 90008 65070</a>
-      <a href="tel:+919491491719">Sreekanth: +91 94914 91719</a>
+      <a href="tel:+919059120100">Sreekanth: +91 90591 20100</a>
       <span data-i18n="tickerLocation">📍 MAHABUBNAGAR, TELANGANA</span>
 
       <span data-i18n="tickerTitle">📞 CALL FOR BOOKINGS:</span>
       <a href="tel:+919000865070">Naveen Kumar: +91 90008 65070</a>
-      <a href="tel:+919491491719">Sreekanth: +91 94914 91719</a>
+      <a href="tel:+919059120100">Sreekanth: +91 90591 20100</a>
       <span data-i18n="tickerLocation">📍 MAHABUBNAGAR, TELANGANA</span>
     </div>
   </div>
@@ -1058,8 +1125,8 @@
         <div class="hero-tag" data-i18n="heroTag">A BEAUTIFUL PLACE FOR BEAUTIFUL MOMENTS</div>
 
         <h1>
-          <span data-i18n="heroTitle1">Your Special Moments,</span><br>
-          <span data-i18n="heroTitle2">Our Perfect Venue</span>
+          <span data-i18n="heroTitle1">Sacred Traditions,</span><br>
+          <span data-i18n="heroTitle2">Beautiful Celebrations</span>
         </h1>
 
         <p data-i18n="heroDescription">
@@ -1127,7 +1194,7 @@
       <div class="about-image">
         <img
           src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85"
-          alt="Illustrative celebration venue image">
+          alt="AVS Convention Hall traditional Hindu celebration setting">
       </div>
 
       <div class="about-content">
@@ -1170,154 +1237,155 @@
         </p>
       </div>
 
-      <div class="events-grid">
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Engagement celebration" loading="lazy">
-          <h3 data-i18n="event1">Engagements</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=800&q=80" alt="Wedding celebration" loading="lazy">
-          <h3 data-i18n="event2">Weddings / Marriages</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Pre wedding celebration" loading="lazy">
-          <h3 data-i18n="event3">Pre-Wedding Celebrations</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80" alt="Wedding reception" loading="lazy">
-          <h3 data-i18n="event4">Wedding Receptions</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Post wedding reception" loading="lazy">
-          <h3 data-i18n="event5">Post-Wedding Receptions</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Haldi ceremony" loading="lazy">
-          <h3 data-i18n="event6">Haldi Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=80" alt="Mehendi ceremony" loading="lazy">
-          <h3 data-i18n="event7">Mehendi Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=80" alt="Sangeet ceremony" loading="lazy">
-          <h3 data-i18n="event8">Sangeet Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Pellikoduku and Pellikuthuru" loading="lazy">
-          <h3 data-i18n="event9">Pellikoduku / Pellikuthuru</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Wedding anniversary" loading="lazy">
-          <h3 data-i18n="event10">Wedding Anniversaries</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Half saree function" loading="lazy">
-          <h3 data-i18n="event11">Half Saree Functions</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Dhoti ceremony" loading="lazy">
-          <h3 data-i18n="event12">Dhoti Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Naming ceremony" loading="lazy">
-          <h3 data-i18n="event13">Naming Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80" alt="Annaprashana ceremony" loading="lazy">
-          <h3 data-i18n="event14">Annaprashana</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Cradle ceremony" loading="lazy">
-          <h3 data-i18n="event15">Cradle Ceremony</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Shastipurti celebration" loading="lazy">
-          <h3 data-i18n="event16">Shastipurti</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Seemantham baby shower" loading="lazy">
-          <h3 data-i18n="event17">Seemantham / Baby Shower</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=80" alt="Gruhapravesham celebration" loading="lazy">
-          <h3 data-i18n="event18">Gruhapravesham</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Satyanarayana Swamy Vratham" loading="lazy">
-          <h3 data-i18n="event19">Satyanarayana Swamy Vratham</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Birthday celebration" loading="lazy">
-          <h3 data-i18n="event20">Birthday Celebrations</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=80" alt="First birthday celebration" loading="lazy">
-          <h3 data-i18n="event21">First Birthday</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Family gathering" loading="lazy">
-          <h3 data-i18n="event22">Family Gatherings</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Retirement celebration" loading="lazy">
-          <h3 data-i18n="event23">Retirement Celebrations</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Felicitations" loading="lazy">
-          <h3 data-i18n="event24">Felicitations</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Business meeting" loading="lazy">
-          <h3 data-i18n="event25">Meetings</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Corporate event" loading="lazy">
-          <h3 data-i18n="event26">Corporate Events</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Conference and seminar" loading="lazy">
-          <h3 data-i18n="event27">Conferences & Seminars</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?auto=format&fit=crop&w=800&q=80" alt="Product launch event" loading="lazy">
-          <h3 data-i18n="event28">Product Launches</h3>
-        </article>
-
-        <article class="event-card">
-          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=80" alt="Award function" loading="lazy">
-          <h3 data-i18n="event29">Award Functions</h3>
-        </article>
-
-      </div>
+        <div class="event-category">
+          <h3>Wedding & Marriage Ceremonies</h3>
+          <p>వివాహ మరియు పెళ్లి వేడుకలు</p>
+          <div class="events-grid">
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">💍</div>
+              <img src="images/events/engagement.jpg" alt="Engagement / Nischitartham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Engagement / Nischitartham</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🙏</div>
+              <img src="images/events/wedding.jpg" alt="Wedding / Marriage - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Wedding / Marriage</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌼</div>
+              <img src="images/events/pellikoduku.jpg" alt="Pellikoduku &amp; Pellikuthuru - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Pellikoduku & Pellikuthuru</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌻</div>
+              <img src="images/events/haldi.jpg" alt="Haldi / Pellikuthuru Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Haldi / Pellikuthuru Ceremony</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌿</div>
+              <img src="images/events/mehendi.jpg" alt="Mehendi Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Mehendi Ceremony</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🎶</div>
+              <img src="images/events/sangeet.jpg" alt="Sangeet &amp; Pre-Wedding - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Sangeet & Pre-Wedding</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌺</div>
+              <img src="images/events/reception.jpg" alt="Wedding Reception - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Wedding Reception</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🪔</div>
+              <img src="images/events/post-wedding.jpg" alt="Post-Wedding Reception - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Post-Wedding Reception</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">💐</div>
+              <img src="images/events/anniversary.jpg" alt="Wedding Anniversary - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Wedding Anniversary</h3>
+            </article>
+          </div>
+        </div>
+        <div class="event-category">
+          <h3>Traditional Hindu Samskaras & Family Ceremonies</h3>
+          <p>సాంప్రదాయ హిందూ సంస్కారాలు మరియు కుటుంబ వేడుకలు</p>
+          <div class="events-grid">
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌸</div>
+              <img src="images/events/seemantham.jpg" alt="Seemantham / Srimantham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Seemantham / Srimantham</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🪷</div>
+              <img src="images/events/naming-ceremony.jpg" alt="Naming Ceremony / Namakaranam - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Naming Ceremony / Namakaranam</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🍚</div>
+              <img src="images/events/annaprashana.jpg" alt="Annaprashana - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Annaprashana</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">👶</div>
+              <img src="images/events/cradle-ceremony.jpg" alt="Cradle Ceremony / Barasala - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Cradle Ceremony / Barasala</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌺</div>
+              <img src="images/events/half-saree.jpg" alt="Half Saree Function - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Half Saree Function</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🪔</div>
+              <img src="images/events/dhoti-ceremony.jpg" alt="Dhoti Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Dhoti Ceremony</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🏡</div>
+              <img src="images/events/gruhapravesham.jpg" alt="Gruhapravesham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Gruhapravesham</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🙏</div>
+              <img src="images/events/satyanarayana-vratham.jpg" alt="Satyanarayana Swamy Vratham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Satyanarayana Swamy Vratham</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🪔</div>
+              <img src="images/events/shastipoorthi.jpg" alt="Shastipoorthi - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Shastipoorthi</h3>
+            </article>
+          </div>
+        </div>
+        <div class="event-category">
+          <h3>Birthday & Auspicious Family Celebrations</h3>
+          <p>పుట్టినరోజులు మరియు శుభకార్యాలు</p>
+          <div class="events-grid">
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🎂</div>
+              <img src="images/events/first-birthday.jpg" alt="First Birthday - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>First Birthday</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🎉</div>
+              <img src="images/events/birthday.jpg" alt="Birthday Celebrations - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Birthday Celebrations</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">👨‍👩‍👧‍👦</div>
+              <img src="images/events/family-gathering.jpg" alt="Family Gatherings - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Family Gatherings</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🌼</div>
+              <img src="images/events/felicitation.jpg" alt="Retirement &amp; Felicitations - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Retirement & Felicitations</h3>
+            </article>
+          </div>
+        </div>
+        <div class="event-category">
+          <h3>Meetings & Other Gatherings</h3>
+          <p>సమావేశాలు మరియు ఇతర కార్యక్రమాలు</p>
+          <div class="events-grid">
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🏛️</div>
+              <img src="images/events/meetings.jpg" alt="Meetings &amp; Conferences - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Meetings & Conferences</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🤝</div>
+              <img src="images/events/corporate-events.jpg" alt="Corporate Events - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Corporate Events</h3>
+            </article>
+            <article class="event-card">
+              <div class="event-symbol" aria-hidden="true">🏆</div>
+              <img src="images/events/awards.jpg" alt="Award Functions - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <h3>Award Functions</h3>
+            </article>
+          </div>
+        </div>
     </div>
   </section>
 
@@ -1503,7 +1571,7 @@
             <div class="symbol">📞</div>
             <div>
               <strong>Sreekanth</strong>
-              <a href="tel:+919491491719">+91 94914 91719 — <span data-i18n="tapToCall">Tap to Call</span></a>
+              <a href="tel:+919059120100">+91 90591 20100 — <span data-i18n="tapToCall">Tap to Call</span></a>
             </div>
           </div>
 
@@ -1567,17 +1635,17 @@
 
             <div class="person-name">Sreekanth</div>
 
-            <a class="phone-number" href="tel:+919491491719">
-              +91 94914 91719
+            <a class="phone-number" href="tel:+919059120100">
+              +91 90591 20100
             </a>
 
             <div class="contact-actions">
-              <a class="btn small-btn call-btn" href="tel:+919491491719" data-i18n="callNow">
+              <a class="btn small-btn call-btn" href="tel:+919059120100" data-i18n="callNow">
                 ☎ Call Now
               </a>
 
               <a class="btn small-btn whatsapp-btn"
-                href="https://wa.me/919491491719"
+                href="https://wa.me/919059120100"
                 target="_blank" rel="noopener">
                 WhatsApp
               </a>
@@ -1619,7 +1687,7 @@
         <div>
           <h3 data-i18n="footerCallTitle">Call Us</h3>
           <p><a href="tel:+919000865070">Naveen: +91 90008 65070</a></p>
-          <p><a href="tel:+919491491719">Sreekanth: +91 94914 91719</a></p>
+          <p><a href="tel:+919059120100">Sreekanth: +91 90591 20100</a></p>
           <p>
             <a href="https://maps.app.goo.gl/AptVzv3bpSi44kQ4A?g_st=aw"
               target="_blank" rel="noopener" data-i18n="footerMap">
@@ -1672,9 +1740,9 @@
         tickerLocation: "📍 MAHABUBNAGAR, TELANGANA",
 
         heroTag: "A BEAUTIFUL PLACE FOR BEAUTIFUL MOMENTS",
-        heroTitle1: "Your Special Moments,",
-        heroTitle2: "Our Perfect Venue",
-        heroDescription: "Make your celebrations memorable at AVS Convention Hall A/C. A welcoming venue for weddings, traditional ceremonies, family celebrations and special occasions in Mahabubnagar.",
+        heroTitle1: "Sacred Traditions,",
+        heroTitle2: "Beautiful Celebrations",
+        heroDescription: "Celebrate sacred beginnings and cherished family traditions at AVS Convention Hall A/C — a welcoming venue for Hindu weddings, auspicious ceremonies and traditional celebrations in Mahabubnagar.",
         heroButton1: "Enquire for Booking →",
         heroButton2: "Explore Events",
 
@@ -1695,7 +1763,7 @@
 
         eventsEyebrow: "Celebrate Every Occasion",
         eventsTitle: "Events & Celebrations",
-        eventsDescription: "A venue for memorable occasions, family functions, traditional ceremonies and professional gatherings.",
+        eventsDescription: "A welcoming venue for Hindu weddings, sacred samskaras, traditional family ceremonies and auspicious celebrations.",
 
         event1: "Engagements",
         event2: "Weddings / Marriages",
@@ -1805,9 +1873,9 @@
         tickerLocation: "📍 మహబూబ్‌నగర్, తెలంగాణ",
 
         heroTag: "మీ ఆనంద వేడుకలకు అందమైన వేదిక",
-        heroTitle1: "మీ ప్రత్యేక సందర్భాలకు,",
-        heroTitle2: "మా అందమైన వేదిక",
-        heroDescription: "AVS కన్వెన్షన్ హాల్ A/Cలో మీ వేడుకలను చిరస్మరణీయంగా జరుపుకోండి. వివాహాలు, సంప్రదాయ వేడుకలు, కుటుంబ కార్యక్రమాలు మరియు ఇతర ప్రత్యేక సందర్భాలకు అనువైన వేదిక.",
+        heroTitle1: "మీ సంప్రదాయ వేడుకలకు,",
+        heroTitle2: "అందమైన వేడుకల వేదిక",
+        heroDescription: "AVS కన్వెన్షన్ హాల్ A/Cలో హిందూ వివాహాలు, శుభకార్యాలు, సంప్రదాయ సంస్కారాలు మరియు కుటుంబ వేడుకలను ఆనందంగా జరుపుకోండి.",
         heroButton1: "బుకింగ్ కోసం సంప్రదించండి →",
         heroButton2: "వేడుకలను చూడండి",
 
@@ -1828,7 +1896,7 @@
 
         eventsEyebrow: "ప్రతి సందర్భాన్ని ఆనందంగా జరుపుకోండి",
         eventsTitle: "వేడుకలు మరియు కార్యక్రమాలు",
-        eventsDescription: "కుటుంబ వేడుకలు, సంప్రదాయ కార్యక్రమాలు మరియు ఇతర ప్రత్యేక సందర్భాలకు అనువైన వేదిక.",
+        eventsDescription: "హిందూ వివాహాలు, శుభకార్యాలు, సంప్రదాయ సంస్కారాలు మరియు కుటుంబ వేడుకలకు అనువైన వేదిక.",
 
         event1: "నిశ్చితార్థ వేడుకలు",
         event2: "వివాహాలు",
@@ -2021,7 +2089,7 @@
         labels.requirements + ": " + (formData.get("requirements").trim() || "Not specified")
       ];
 
-      const whatsappUrl = "https://wa.me/919491491719?text=" +
+      const whatsappUrl = "https://wa.me/919059120100?text=" +
         encodeURIComponent(details.join("\n"));
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     });
