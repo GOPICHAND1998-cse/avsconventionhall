@@ -24,7 +24,9 @@
   <meta property="og:description" content="Explore AVS Convention Hall A/C in Srinivasa Colony, Mahabubnagar. Enquire about weddings, receptions and family functions.">
   <meta property="og:url" content="https://gopichand1998-cse.github.io/avsconventionhall/">
   <meta property="og:site_name" content="AVS Convention Hall A/C">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://gopichand1998-cse.github.io/avsconventionhall/images/wedding.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  
   <meta name="twitter:title" content="AVS Convention Hall A/C | Mahabubnagar">
   <meta name="twitter:description" content="A venue for weddings, receptions and special celebrations in Mahabubnagar.">
 
@@ -1063,10 +1065,83 @@
       .event-symbol { height: 125px; }
     }
 
+
+    /* PREMIUM PHOTO EXPERIENCE */
+    .hero {
+      background-image:
+        linear-gradient(100deg, rgba(30, 8, 13, .94) 0%, rgba(48, 12, 19, .78) 48%, rgba(48, 12, 19, .28) 100%),
+        url("images/wedding.jpg");
+      background-size: cover;
+      background-position: center 42%;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, rgba(24, 7, 11, .22), transparent 55%);
+      pointer-events: none;
+    }
+    .event-card img {
+      cursor: zoom-in;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+    .event-card:focus-within { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .image-lightbox {
+      width: min(94vw, 1100px);
+      max-width: none;
+      max-height: 92vh;
+      margin: auto;
+      padding: 14px;
+      border: 1px solid rgba(232,210,165,.55);
+      border-radius: 10px;
+      background: #241015;
+      color: white;
+      box-shadow: 0 25px 90px rgba(0,0,0,.5);
+    }
+    .image-lightbox::backdrop { background: rgba(15, 5, 8, .88); backdrop-filter: blur(5px); }
+    .lightbox-close {
+      display: block;
+      margin: 0 0 10px auto;
+      width: 40px; height: 40px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 50%;
+      color: white; background: transparent;
+      font-size: 24px; cursor: pointer;
+    }
+    .image-lightbox img {
+      display: block;
+      max-width: 100%;
+      max-height: 76vh;
+      width: auto;
+      height: auto;
+      margin: auto;
+      object-fit: contain;
+      border-radius: 5px;
+    }
+    .lightbox-caption { padding: 12px 4px 3px; color: #f3dfb8; text-align: center; font-size: 14px; }
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 2000;
+      padding: 10px 14px; background: white; color: var(--dark-maroon);
+      border-radius: 4px; font-weight: 600;
+    }
+    .skip-link:focus { top: 12px; }
+    @media (max-width: 760px) {
+      .hero { background-position: 58% center; }
+      .hero::before { background: rgba(30, 8, 13, .18); }
+      .image-lightbox { padding: 9px; }
+      .image-lightbox img { max-height: 70vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+
   </style>
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- HEADER -->
   <header>
@@ -1117,6 +1192,7 @@
     </div>
   </div>
 
+  <main id="main-content">
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="container">
@@ -1193,8 +1269,8 @@
 
       <div class="about-image">
         <img
-          src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85"
-          alt="AVS Convention Hall traditional Hindu celebration setting">
+          src="images/reception.jpg"
+          alt="Reception celebration event photograph" loading="lazy" decoding="async">
       </div>
 
       <div class="about-content">
@@ -1243,47 +1319,47 @@
           <div class="events-grid">
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">💍</div>
-              <img src="images/engagement.jpg" alt="Engagement / Nischitartham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/engagement.jpg" alt="Engagement / Nischitartham - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Engagement / Nischitartham</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🙏</div>
-              <img src="images/wedding.jpg" alt="Wedding / Marriage - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/wedding.jpg" alt="Wedding / Marriage - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Wedding / Marriage</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌼</div>
-              <img src="images/pellikoduku.jpg" alt="Pellikoduku &amp; Pellikuthuru - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/pellikoduku.jpg" alt="Pellikoduku &amp; Pellikuthuru - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Pellikoduku & Pellikuthuru</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌻</div>
-              <img src="images/haldi.jpg" alt="Haldi / Pellikuthuru Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/haldi.jpg" alt="Haldi / Pellikuthuru Ceremony - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Haldi / Pellikuthuru Ceremony</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌿</div>
-              <img src="images/mehendi.jpg" alt="Mehendi Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/mehendi.jpg" alt="Mehendi Ceremony - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Mehendi Ceremony</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🎶</div>
-              <img src="images/sangeet.jpg" alt="Sangeet &amp; Pre-Wedding - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/sangeet.jpg" alt="Sangeet &amp; Pre-Wedding - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Sangeet & Pre-Wedding</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌺</div>
-              <img src="images/reception.jpg" alt="Wedding Reception - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/reception.jpg" alt="Wedding Reception - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Wedding Reception</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🪔</div>
-              <img src="images/post-wedding.jpg" alt="Post-Wedding Reception - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/post-wedding.jpg" alt="Post-Wedding Reception - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Post-Wedding Reception</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">💐</div>
-              <img src="images/anniversary.jpg" alt="Wedding Anniversary - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/anniversary.jpg" alt="Wedding Anniversary - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Wedding Anniversary</h3>
             </article>
           </div>
@@ -1294,47 +1370,47 @@
           <div class="events-grid">
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌸</div>
-              <img src="images/seemantham.jpg" alt="Seemantham / Srimantham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/seemantham.jpg" alt="Seemantham / Srimantham - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Seemantham / Srimantham</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🪷</div>
-              <img src="images/naming-ceremony.jpg" alt="Naming Ceremony / Namakaranam - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/naming-ceremony.jpg" alt="Naming Ceremony / Namakaranam - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Naming Ceremony / Namakaranam</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🍚</div>
-              <img src="images/annaprashana.jpg" alt="Annaprashana - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/annaprashana.jpg" alt="Annaprashana - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Annaprashana</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">👶</div>
-              <img src="images/cradle-ceremony.jpg" alt="Cradle Ceremony / Barasala - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/cradle-ceremony.jpg" alt="Cradle Ceremony / Barasala - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Cradle Ceremony / Barasala</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌺</div>
-              <img src="images/half-saree.jpg" alt="Half Saree Function - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/half-saree.jpg" alt="Half Saree Function - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Half Saree Function</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🪔</div>
-              <img src="images/dhoti-ceremony.jpg" alt="Dhoti Ceremony - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/dhoti-ceremony.jpg" alt="Dhoti Ceremony - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Dhoti Ceremony</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🏡</div>
-              <img src="images/gruhapravesham.jpg" alt="Gruhapravesham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/gruhapravesham.jpg" alt="Gruhapravesham - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Gruhapravesham</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🙏</div>
-              <img src="images/satyanarayana-vratham.jpg" alt="Satyanarayana Swamy Vratham - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/satyanarayana-vratham.jpg" alt="Satyanarayana Swamy Vratham - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Satyanarayana Swamy Vratham</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🪔</div>
-              <img src="images/shastipoorthi.jpg" alt="Shastipoorthi - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/shastipoorthi.jpg" alt="Shastipoorthi - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Shastipoorthi</h3>
             </article>
           </div>
@@ -1345,22 +1421,22 @@
           <div class="events-grid">
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🎂</div>
-              <img src="images/first-birthday.jpg" alt="First Birthday - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/first-birthday.jpg" alt="First Birthday - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>First Birthday</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🎉</div>
-              <img src="images/birthday.jpg" alt="Birthday Celebrations - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/birthday.jpg" alt="Birthday Celebrations - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Birthday Celebrations</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">👨‍👩‍👧‍👦</div>
-              <img src="images/family-gathering.jpg" alt="Family Gatherings - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/family-gathering.jpg" alt="Family Gatherings - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Family Gatherings</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🌼</div>
-              <img src="images/felicitation.jpg" alt="Retirement &amp; Felicitations - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/felicitation.jpg" alt="Retirement &amp; Felicitations - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Retirement & Felicitations</h3>
             </article>
           </div>
@@ -1371,17 +1447,17 @@
           <div class="events-grid">
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🏛️</div>
-              <img src="images/meetings.jpg" alt="Meetings &amp; Conferences - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/meetings.jpg" alt="Meetings &amp; Conferences - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Meetings & Conferences</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🤝</div>
-              <img src="images/corporate-events.jpg" alt="Corporate Events - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/corporate-events.jpg" alt="Corporate Events - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Corporate Events</h3>
             </article>
             <article class="event-card">
               <div class="event-symbol" aria-hidden="true">🏆</div>
-              <img src="images/awards.jpg" alt="Award Functions - Hindu traditional celebration" loading="lazy" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
+              <img src="images/awards.jpg" alt="Award Functions - Hindu traditional celebration" loading="lazy" decoding="async" onload="this.parentElement.classList.add('has-poster')" onerror="this.remove()">
               <h3>Award Functions</h3>
             </article>
           </div>
@@ -1657,6 +1733,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- FOOTER -->
   <footer>
@@ -2093,6 +2171,42 @@
         encodeURIComponent(details.join("\n"));
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     });
+
+
+    // Accessible event-photo lightbox. Images remain ordinary page content if JavaScript is unavailable.
+    (function setupEventLightbox() {
+      const gallery = document.querySelector(".events-section");
+      if (!gallery || !("HTMLDialogElement" in window)) return;
+
+      const dialog = document.createElement("dialog");
+      dialog.className = "image-lightbox";
+      dialog.setAttribute("aria-label", "Event photograph viewer");
+      dialog.innerHTML = '<button class="lightbox-close" type="button" aria-label="Close photo">×</button><img alt=""><p class="lightbox-caption"></p>';
+      document.body.appendChild(dialog);
+
+      const preview = dialog.querySelector("img");
+      const caption = dialog.querySelector(".lightbox-caption");
+      const closeButton = dialog.querySelector(".lightbox-close");
+
+      gallery.addEventListener("click", function(event) {
+        const image = event.target.closest(".event-card img");
+        if (!image || !image.isConnected) return;
+        preview.src = image.currentSrc || image.src;
+        preview.alt = image.alt || "AVS Convention Hall event photograph";
+        const title = image.closest(".event-card").querySelector("h3");
+        caption.textContent = title ? title.textContent.trim() : preview.alt;
+        dialog.showModal();
+        closeButton.focus();
+      });
+
+      closeButton.addEventListener("click", function() { dialog.close(); });
+      dialog.addEventListener("click", function(event) {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener("close", function() {
+        preview.removeAttribute("src");
+      });
+    })();
 
     // Automatically update copyright year
     document.getElementById("year").textContent = new Date().getFullYear();
