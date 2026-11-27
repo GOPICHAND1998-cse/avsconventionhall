@@ -1052,8 +1052,9 @@
         radial-gradient(circle at 50% 40%, rgba(255,220,150,.2), transparent 42%),
         linear-gradient(135deg, #511722, #8b3c36 55%, #c49a50);
     }
-    .event-card img { display: none; }
-    .event-card.has-poster img { display: block; }
+    /* Keep gallery photos visible by default; retain the icon only as a fallback. */
+    .event-card img { display: block; width: 100%; height: 205px; object-fit: cover; }
+    .event-card .event-symbol { display: grid; }
     .event-card.has-poster .event-symbol { display: none; }
     .poster-note {
       margin: 20px auto 0; max-width: 760px; text-align: center;
